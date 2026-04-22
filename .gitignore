@@ -1,0 +1,8 @@
+node_modules/
+dist/
+temporary screenshots/
+.DS_Store
+Thumbs.db
+*.log
+
+.vercel

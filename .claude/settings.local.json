@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(\"C:/Program Files/nodejs/node.exe\" -e \"console.log\\(process.execPath\\)\")",
+      "Bash(\"C:/Program Files/nodejs/npm.cmd\" --version)",
+      "Bash(\"C:/Program Files/nodejs/npm.cmd\" init -y)",
+      "Bash(\"C:/Program Files/nodejs/npm.cmd\" install -D tailwindcss @tailwindcss/cli)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm install:*)",
+      "Bash(npx @tailwindcss/cli -i src/input.css -o dist/output.css --minify)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(grep -c \"md\\\\\\\\\" dist/output.css)",
+      "Bash(grep -oE '\\\\.md\\\\\\\\\\\\\\\\:[a-z-]+' dist/output.css)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(taskkill //PID 31112 //F)",
+      "Bash(npm list:*)"
+    ]
+  }
+}
